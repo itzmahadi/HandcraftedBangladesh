@@ -10,6 +10,8 @@ A responsive React and TypeScript portfolio prototype exploring how a digital di
 - Search by artisan name, craft, location or description
 - Filter the directory by craft category
 - Empty state with a clear-filters action
+- Clickable sample artisan profiles in a detail dialog
+- Local-only inquiry form demo with browser validation and a clear non-delivery notice
 - Accessible labels, button states and reduced-motion support
 - Unit tests for directory filtering and catalog integrity
 - Continuous integration for tests, linting and production builds
@@ -47,7 +49,7 @@ npm run build
 
 ```text
 src/
-  App.tsx             # Main responsive directory interface
+  App.tsx             # Directory, sample profile dialog and inquiry demo
   App.css             # Layout and responsive styles
   lib/artisans.js     # Sample catalog and pure filtering function
   main.tsx            # React application entry point
@@ -63,13 +65,13 @@ All artisan names, profiles, locations and descriptions in the directory are ill
 
 ## Backend and security status
 
-The current showcased interface does not connect to a production backend, accept submissions, or process payments. Supabase integration and database policies are not claimed as operational. Before adding real accounts or user-generated content, configure environment variables, review authentication and row-level security policies, validate uploads, and add server-side protections.
+The current showcased interface does not connect to a production backend, transmit or store inquiry submissions, or process payments. The profile dialog and inquiry form are local-only demonstrations. Supabase integration and database policies are not claimed as operational. Before adding real accounts or user-generated content, configure environment variables, review authentication and row-level security policies, validate uploads, and add server-side protections.
 
 ## Roadmap
 
 - [ ] Verify and document backend schema and access policies before reconnecting Supabase
 - [ ] Add verified artisan profiles with permission to publish
-- [ ] Add profile detail pages and contact workflows
+- [x] Add sample profile details and a local-only inquiry form demonstration
 - [ ] Add end-to-end and accessibility testing
 - [ ] Deploy a public demo and add screenshots
 
