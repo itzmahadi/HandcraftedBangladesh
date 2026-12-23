@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { artisans, filterArtisans, categories } from "./lib/artisans.js";
+import heroImage from "./assets/hero-artisans.jpg";
 import "./App.css";
 
 function App() {
@@ -37,7 +38,7 @@ function App() {
             <div className="hero-note"><span className="note-line" /> A growing directory celebrating local creativity</div>
           </div>
           <div className="hero-image-wrap">
-            <img src="/hero-artisans.jpg" alt="Traditional handmade crafts and artisan work" />
+            <img src={heroImage} alt="Traditional handmade crafts and artisan work" />
             <div className="image-caption"><span>CRAFTED WITH CARE</span><strong>Tradition, carried forward.</strong></div>
           </div>
           <div className="hero-decoration" aria-hidden="true">✳</div>
