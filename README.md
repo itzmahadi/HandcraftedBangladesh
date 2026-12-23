@@ -1,75 +1,78 @@
 # Handcrafted Bangladesh
 
-A community-platform prototype focused on showcasing Bangladeshi artisans, traditional crafts, creative work, and cultural stories.
+A responsive React and TypeScript portfolio prototype exploring how a digital directory could celebrate Bangladeshi artisans and traditional crafts.
 
-## Overview
+> **Status: frontend prototype.** This repository currently demonstrates the interface and client-side directory filtering. It is not a live artisan marketplace or production service.
 
-The application is designed around a simple idea: make it easier to explore local artisans and their work while giving craft communities a place to share stories and events.
+## Features
 
-## Implemented interface areas
+- Responsive landing page and artisan directory
+- Search by artisan name, craft, location or description
+- Filter the directory by craft category
+- Empty state with a clear-filters action
+- Accessible labels, button states and reduced-motion support
+- Unit tests for directory filtering and catalog integrity
+- Continuous integration for tests, linting and production builds
 
-- Home page with featured work and community sections
-- Artisan directory and profile views
-- Craft gallery
-- Events and event-detail pages
-- Stories and story-detail pages
-- Authentication and profile screens
-- Supabase client integration and demo-data initialization utilities
+## Tech stack
 
-## Technology
-
-- React 18 and TypeScript
+- React 18
+- TypeScript
 - Vite
 - Tailwind CSS
-- shadcn/ui and Radix UI
-- React Router
-- TanStack Query
-- Supabase client library
+- Node.js built-in test runner
 
-## Getting started
+## Run locally
 
-### Requirements
-
-- Node.js (LTS recommended)
-- npm
-
-### Run locally
+Requirements: Node.js 20 or newer and npm.
 
 ```bash
 git clone https://github.com/itzmahadi/HandcraftedBangladesh.git
 cd HandcraftedBangladesh
-npm install
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite.
+Vite prints the local development URL in the terminal.
 
-### Available scripts
+## Quality checks
 
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the development server |
-| `npm run build` | Create a production build |
-| `npm run lint` | Run ESLint |
-| `npm run preview` | Preview the production build |
+```bash
+npm test
+npm run lint
+npm run build
+```
 
-## Configuration and data notes
+## Project structure
 
-The codebase includes a Supabase client integration. Supabase-dependent functionality requires a correctly configured project and environment variables; never commit API secrets or private credentials.
+```text
+src/
+  App.tsx             # Main responsive directory interface
+  App.css             # Layout and responsive styles
+  lib/artisans.js     # Sample catalog and pure filtering function
+  main.tsx            # React application entry point
+tests/
+  artisans.test.js    # Catalog and filtering tests
+.github/workflows/
+  ci.yml              # Automated test, lint and build checks
+```
 
-Some artisan, story, and other content is supplied as demo/sample data in the source code, and a database seeding utility is present. Do not interpret the sample profiles, engagement figures, or event details as verified real-world information. The presence of an integration in the source does not by itself confirm that a production backend is configured or deployed.
+## Data and image notice
 
-## Project status
+All artisan names, profiles, locations and descriptions in the directory are illustrative sample content. They are not verified real people or business listings. Images are loaded from Unsplash URLs and require an internet connection. Replace sample records only with content that has been verified and used with permission.
 
-This is a work in progress and should be treated as a prototype rather than a production service. Before presenting it as a finished product, verify the backend configuration, review authentication and database access policies, replace sample content, add tests, and document a deployment.
+## Backend and security status
+
+The current showcased interface does not connect to a production backend, accept submissions, or process payments. Supabase integration and database policies are not claimed as operational. Before adding real accounts or user-generated content, configure environment variables, review authentication and row-level security policies, validate uploads, and add server-side protections.
 
 ## Roadmap
 
-- Verify and document the Supabase schema, authentication, and row-level security policies
-- Separate demo content from production data
-- Add automated tests and accessibility checks
-- Add screenshots and a live demo after deployment
+- [ ] Verify and document backend schema and access policies before reconnecting Supabase
+- [ ] Add verified artisan profiles with permission to publish
+- [ ] Add profile detail pages and contact workflows
+- [ ] Add end-to-end and accessibility testing
+- [ ] Deploy a public demo and add screenshots
 
 ## License
 
-No license has been added yet. Contact the repository owner before reusing this project.
+No license has been added. Contact the repository owner before reusing this project.
